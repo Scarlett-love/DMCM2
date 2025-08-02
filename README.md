@@ -1,2 +1,2 @@
 # DMCM2
-The proposed DMCM method here, few-shot learning, hyperspectral classification.
+The proposed DMCM2 method here, few-shot learning, hyperspectral classification.
